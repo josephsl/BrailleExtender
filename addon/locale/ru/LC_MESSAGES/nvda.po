@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-11-23 05:14+0000\n"
-"PO-Revision-Date: 2026-11-23 13:53\n"
+"POT-Creation-Date: 2026-11-30 05:44+0000\n"
+"PO-Revision-Date: 2026-11-30 05:45\n"
 "Last-Translator: \n"
 "Language-Team: Russian\n"
 "Language: ru_RU\n"
@@ -1112,7 +1112,7 @@ msgstr "Поведение рутингов в текстовых &редакт�
 
 #: addon\globalPlugins\brailleEssentials\settings.py:126
 msgid "Automatically switch to review mode in &terminal windows (cmd, bash, PuTTY, PowerShell Maxima…)"
-msgstr ""
+msgstr "Автоматически переключаться в режим обзора в окнах &терминала (cmd, bash, PuTTY, PowerShell Maxima…)"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:134
 msgid "Announce &volume changes:"
@@ -2543,5 +2543,8 @@ msgid "* Updated the add-on code to BrailleExtender commit 2feb287d (2026-11-08)
 "\t* NVDA will no longer enter browse mode in Microsoft Word automatically if using braille rotor feature.\n"
 "* In Microsoft Word, skip rotor focus-context probing when no braille display is connected, avoiding long UI Automation element scans on large documents (contributed by serrebidev).\n"
 "* NVDA will replace tab characters with appropriate number of space characters (contributed by AdamMagued)."
-msgstr ""
+msgstr "* Обновлен код дополнения до BrailleExtender commit 2feb287d (2026-11-08):\n"
+"\t* NVDA больше не будет автоматически переходить в режим обзора в Microsoft Word при использовании функции ротора Брайля.\n"
+"* В Microsoft Word можно пропустить проверку фокуса контекста ротора, если брайлевский дисплей не подключен, что позволяет избежать длительного сканирования элементов автоматизации пользовательского интерфейса в больших документах (предложение от serrebidev).\n"
+"* NVDA заменит символы табуляции соответствующим количеством пробелов (предложение от AdamMagued)."
 
