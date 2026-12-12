@@ -1,5 +1,5 @@
 # Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
-# Copyright 2016-2026 Dalen Bernaca, Joseph Lee, André-Abush CLAUSE, released under GPL.
+# Copyright 2016-2027 Dalen Bernaca, Joseph Lee, André-Abush CLAUSE, released under GPL.
 
 """
 All constants in one place.

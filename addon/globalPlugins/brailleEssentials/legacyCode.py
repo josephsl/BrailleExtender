@@ -1,5 +1,5 @@
 # Part of Braille Essentials add-on
-# Copyright (C) 2026 by Dalen Bernaca
+# Copyright (C) 2026-2027 by Dalen Bernaca
 
 """
 The purpose of this module is to aggregate all legacy code from Braille Extender that would, inevitably, be deprecated.

@@ -2,7 +2,7 @@
 # Braille Essentials (forked from BrailleExtender) Addon for NVDA
 # This file is covered by the GNU General Public License.
 # See the file LICENSE for more details.
-# Copyright (C) 2016-2026 Joseph Lee, Dalen Bernaca, André-Abush Clause <dev@andreabc.net>
+# Copyright (C) 2016-2027 Joseph Lee, Dalen Bernaca, André-Abush Clause <dev@andreabc.net>
 
 import addonHandler
 import wx

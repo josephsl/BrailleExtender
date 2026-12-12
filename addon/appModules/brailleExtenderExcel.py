@@ -1,7 +1,7 @@
 # coding: utf-8
 # brailleExtenderExcel.py
 # Part of Braille Essentials addon for NVDA
-# Copyright 2026 Joseph Lee, André-Abush Clause, released under GPL.
+# Copyright 2026-2027 Joseph Lee, André-Abush Clause, released under GPL.
 
 import ctypes
 import itertools

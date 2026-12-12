@@ -1,6 +1,6 @@
 # coding: utf-8
 # patches.py - Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
-# Copyright 2016-2026 Joseph Lee, André-Abush CLAUSE, released under GPL.
+# Copyright 2016-2027 Joseph Lee, André-Abush CLAUSE, released under GPL.
 
 import bisect
 import ctypes

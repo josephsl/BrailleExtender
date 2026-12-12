@@ -3,7 +3,7 @@
 # Copies Braille Extender's old configuration directory for Braille Essentials to use if necessary (forking leftovers needing migration)
 # And, prevents Braille Essentials from being installed on older NVDA versions since we will be removing older patch support and switching to new API
 #
-# Copyright (C) 2026 by Dalen Bernaca, under GPL
+# Copyright (C) 2026-2027 by Dalen Bernaca, under GPL
 
 from os import path
 from logHandler import log
